@@ -4,3 +4,5 @@ langsmith
 python-dotenv
 langchain_groq
 langchain_tavily
+langchain_google_genai
+langgraph-cli[inmem]
